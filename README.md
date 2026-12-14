@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/banner.svg" alt="StockSense banner" width="100%" />
+  <img src=".github/assets/banner.png" alt="StockSense banner" width="100%" />
 </div>
 
 <h1 align="center">StockSense</h1>
